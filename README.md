@@ -87,14 +87,6 @@ Food order processing, remaining OS module integration, and end-to-end testing a
 - Demonstrate practical applications of DBMS and OS concepts.
 - Improve coordination and efficiency in restaurant order management.
 
-## 👥 Team Members
-
-- **Divya Agarwal** — Frontend development, login/signup integration, and project documentation.
-- **Geo Emmanuel and Divya Agarwal** — PHP backend development and database connectivity.
-- **Divya Agarwal and Mayank Dhami** — Database schema and design.
-- **Aviral Pundir** — C-based CPU scheduling module.
-- **Aradhya Rawat** — Additional Operating System modules.
-
 ---
 
 **FoodFlow — From Kitchen to Doorstep 🍕**
